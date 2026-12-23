@@ -39,22 +39,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  /* Mobile search toggle (header icon) */
-  const searchToggleBtn = document.getElementById('searchToggleBtn');
-  const searchBarWrap = document.getElementById('searchBarWrap');
-  if (searchToggleBtn && searchBarWrap) {
-    searchToggleBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      const willShow = searchBarWrap.classList.contains('hidden');
-      searchBarWrap.classList.toggle('hidden');
-      searchToggleBtn.setAttribute('aria-expanded', willShow ? 'true' : 'false');
-      if (willShow) {
-        const inp = document.getElementById('productSearch');
-        if (inp) setTimeout(() => inp.focus(), 50);
-      }
-    });
-  }
-
   /* ------------------------------------------------------
      1b) TEMA TERANG/GELAP (2 mode)
          Kompatibilitas: nilai 'auto' lama tetap dihormati.
