@@ -18,15 +18,15 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>YourPrint — ATK & Jasa Percetakan Online</title>
-<meta name="description" content="YourPrint: solusi kreatif, percetakan, ATK, dan produk digital. Cetak dokumen, banner, buku custom, plus Market Digital — template, ebook, prompt AI, dan administrasi siap pakai.">
+<title>YourPrint â€” ATK & Jasa Percetakan Online</title>
+<meta name="description" content="YourPrint: solusi kreatif, percetakan, ATK, dan produk digital. Cetak dokumen, banner, buku custom, plus Market Digital â€” template, ebook, prompt AI, dan administrasi siap pakai.">
 <link rel="canonical" href="https://yourprint.my.id/">
 <meta name="keywords" content="percetakan online, toko ATK, cetak dokumen, cetak banner, jasa jilid, buku custom, Manado">
 <meta name="author" content="YourPrint">
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="YourPrint — ATK & Jasa Percetakan Online">
-<meta property="og:description" content="Solusi kreatif, percetakan, dan produk digital. Cetak dokumen, banner, buku custom, plus Market Digital — template, ebook, dan prompt AI siap pakai.">
+<meta property="og:title" content="YourPrint â€” ATK & Jasa Percetakan Online">
+<meta property="og:description" content="Solusi kreatif, percetakan, dan produk digital. Cetak dokumen, banner, buku custom, plus Market Digital â€” template, ebook, dan prompt AI siap pakai.">
 <meta property="og:url" content="https://yourprint.my.id/">
 <meta property="og:site_name" content="YourPrint">
 <meta property="og:image" content="https://yourprint.my.id/images/logo/logo.png">
@@ -35,7 +35,7 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="YourPrint — ATK & Jasa Percetakan Online">
+<meta name="twitter:title" content="YourPrint â€” ATK & Jasa Percetakan Online">
 <meta name="twitter:description" content="Toko alat tulis kantor dan jasa percetakan online. Cetak dokumen, foto, banner, dan jilid dalam hitungan menit.">
 
 <!-- Favicon -->
@@ -83,69 +83,77 @@
 <body class="bg-paper text-ink font-body antialiased">
 
 <!-- ============ NAVBAR ============ -->
-<header class="sticky top-0 z-40 bg-paper/90 backdrop-blur border-b border-line">
+<header class="sticky top-0 z-40 site-header">
   <div class="max-w-7xl mx-auto px-4 md:px-8">
-    <div class="flex items-center justify-between h-14 md:h-16">
+    <div class="flex items-center justify-between h-16 md:h-[72px] gap-3">
 
       <!-- Logo -->
-      <a href="#home" class="flex items-center gap-2 group">
-        <span class="brand-dark relative grid place-items-center w-8 h-8 md:w-9 md:h-9 rounded-md overflow-hidden bg-ink text-paper font-display font-bold text-lg rotate-[-3deg] group-hover:rotate-0 transition-transform">
-          <img src="images/logo/logo.png" alt="YourPrint — ATK & Jasa Percetakan Online" class="w-full h-full object-cover"
+      <a href="#home" class="flex items-center gap-2.5 group shrink-0">
+        <span class="brand-dark relative grid place-items-center w-9 h-9 md:w-10 md:h-10 rounded-xl overflow-hidden bg-white/15 text-white font-display font-bold text-lg shadow-sm">
+          <img src="images/logo/logo.png" alt="YourPrint - ATK & Jasa Percetakan Online" class="w-full h-full object-cover"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
           <span class="logo-fallback">Y</span>
         </span>
-        <span class="font-display font-bold text-lg md:text-xl tracking-tight">Your<span class="text-stamp">Print</span></span>
+        <div class="leading-none">
+          <span class="font-display font-bold text-lg md:text-xl tracking-tight text-white">Your<span class="text-[#FFB85C]">Print</span></span>
+          <span class="hidden md:block text-[10px] tracking-[0.18em] uppercase text-white/65 mt-1 font-medium">Print &amp; Digital</span>
+        </div>
       </a>
 
       <!-- Desktop nav -->
-      <nav class="hidden lg:flex items-center gap-6 xl:gap-7 font-medium text-sm">
+      <nav class="hidden lg:flex items-center gap-6 xl:gap-7 font-medium text-sm text-white/90">
         <a href="#home" class="nav-link">Home</a>
-        <a href="#layanan" class="nav-link">Layanan Cetak</a>
+        <a href="#layanan" class="nav-link">Layanan</a>
         <a href="#digital" class="nav-link">Market Digital</a>
-        <a href="#produk" class="nav-link">Produk Populer</a>
+        <a href="#produk" class="nav-link">Produk</a>
         <a href="#unggulan" class="nav-link">Buku Custom</a>
-        <a href="undangan.html" class="nav-link">💌 Undangan</a>
+        <a href="undangan.html" class="nav-link">Undangan</a>
         <a href="#kontak" class="nav-link">Kontak</a>
       </nav>
 
-      <!-- Right side: cart + mobile toggle -->
-      <div class="flex items-center gap-2 md:gap-3">
-        <button id="cartToggle" class="relative flex items-center gap-2 px-2.5 py-1.5 md:px-3 md:py-2 rounded-md border border-ink/15 hover:border-stamp hover:text-stamp transition-colors">
+      <!-- Right side -->
+      <div class="flex items-center gap-1.5 md:gap-2">
+        <button id="searchToggleBtn" class="header-icon-btn lg:hidden" aria-label="Cari produk" aria-controls="searchBarWrap" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <a href="akun.html" class="header-icon-btn" aria-label="Akun saya">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="8" r="4"/></svg>
+        </a>
+        <button id="cartToggle" class="header-icon-btn relative" aria-label="Buka keranjang">
           <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.5 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"/></svg>
-          <span class="hidden sm:inline text-sm font-medium">Keranjang</span>
-          <span id="cartCount" class="absolute -top-2 -right-2 bg-stamp text-white text-[11px] font-bold w-5 h-5 rounded-full grid place-items-center">0</span>
-          <span id="cartBadge" class="absolute -top-2 left-1/2 -translate-x-1/2 bg-green-500 text-white text-[10px] font-bold min-w-[18px] h-[18px] rounded-full grid place-items-center hidden">0</span>
+          <span id="cartCount" class="cart-badge-count">0</span>
+          <span id="cartBadge" class="cart-badge-status hidden">0</span>
         </button>
 
-        <button id="themeToggle" class="relative flex items-center justify-center w-9 h-9 rounded-md border border-ink/15 hover:border-stamp hover:text-stamp transition-colors" aria-label="Ganti mode terang/gelap" aria-live="polite">
+        <button id="themeToggle" class="header-icon-btn" aria-label="Ganti mode terang/gelap" aria-live="polite">
           <svg id="themeIconMoon" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           <svg id="themeIconSun" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         </button>
 
-        <button id="mobileMenuBtn" class="lg:hidden p-2 -mr-2" aria-label="Buka menu">
+        <button id="mobileMenuBtn" class="header-icon-btn lg:hidden" aria-label="Buka menu">
           <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
     </div>
 
     <!-- Search bar -->
-    <div class="pb-2.5 md:pb-3">
-      <div class="relative">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 absolute left-3.5 md:left-4 top-1/2 -translate-y-1/2 text-slate-soft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-        <input id="productSearch" type="search" placeholder="Cari produk ATK... misal: pulpen, kertas, buku"
-          class="w-full h-9 md:h-10 pl-9 md:pl-10 pr-8 md:pr-9 rounded-full border border-line surface text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-stamp/40 focus:border-stamp">
-        <button id="productSearchClear" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-soft hover:text-stamp" aria-label="Hapus pencarian">
+    <div id="searchBarWrap" class="pb-3 md:pb-4 hidden lg:block">
+      <div class="relative max-w-2xl lg:max-w-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-slate-soft pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input id="productSearch" type="search" placeholder="Cari produk, layanan, atau kebutuhan cetak..."
+          class="header-search-input">
+        <button id="productSearchClear" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-soft hover:text-stamp p-1" aria-label="Hapus pencarian">
           <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
         </button>
       </div>
     </div>
 
     <!-- Mobile nav -->
-    <nav id="mobileMenu" class="hidden lg:hidden pb-3 flex flex-col gap-1 font-medium text-sm">
+    <nav id="mobileMenu" class="hidden lg:hidden pb-4 flex flex-col gap-1 font-medium text-sm">
       <a href="#home" class="mobile-nav-link">Home</a>
-      <a href="#layanan" class="mobile-nav-link">Layanan Cetak</a>
+      <a href="#layanan" class="mobile-nav-link">Layanan</a>
       <a href="#digital" class="mobile-nav-link">Market Digital</a>
-      <a href="#produk" class="mobile-nav-link">Produk Populer</a>
+      <a href="#produk" class="mobile-nav-link">Produk</a>
       <a href="#unggulan" class="mobile-nav-link">Buku Custom</a>
       <a href="undangan.html" class="mobile-nav-link">Undangan</a>
       <a href="#kontak" class="mobile-nav-link">Kontak</a>
@@ -157,70 +165,142 @@
 <section class="yp-ticker" aria-label="Informasi layanan">
   <div class="yp-ticker__track">
     <div class="yp-ticker__group">
-      <span class="yp-ticker__item">🖨️ Cetak dokumen, foto, banner, jilid &amp; buku custom</span>
-      <span class="yp-ticker__item">⚡ Proses cepat — unggah file, konfirmasi via WhatsApp</span>
-      <span class="yp-ticker__item">💎 Market Digital: template, ebook, prompt AI, administrasi</span>
-      <span class="yp-ticker__item">💌 Undangan cetak &amp; digital</span>
-      <span class="yp-ticker__item">📦 ATK lengkap &amp; pengiriman</span>
-      <span class="yp-ticker__item">🌟 Jasa Joki Tugas — isi form, estimasi via WA</span>
+      <span class="yp-ticker__item">ðŸ–¨ï¸ Cetak dokumen, foto, banner, jilid &amp; buku custom</span>
+      <span class="yp-ticker__item">âš¡ Proses cepat â€” unggah file, konfirmasi via WhatsApp</span>
+      <span class="yp-ticker__item">ðŸ’Ž Market Digital: template, ebook, prompt AI, administrasi</span>
+      <span class="yp-ticker__item">ðŸ’Œ Undangan cetak &amp; digital</span>
+      <span class="yp-ticker__item">ðŸ“¦ ATK lengkap &amp; pengiriman</span>
+      <span class="yp-ticker__item">ðŸŒŸ Jasa Joki Tugas â€” isi form, estimasi via WA</span>
     </div>
     <div class="yp-ticker__group" aria-hidden="true">
-      <span class="yp-ticker__item">🖨️ Cetak dokumen, foto, banner, jilid &amp; buku custom</span>
-      <span class="yp-ticker__item">⚡ Proses cepat — unggah file, konfirmasi via WhatsApp</span>
-      <span class="yp-ticker__item">💎 Market Digital: template, ebook, prompt AI, administrasi</span>
-      <span class="yp-ticker__item">💌 Undangan cetak &amp; digital</span>
-      <span class="yp-ticker__item">📦 ATK lengkap &amp; pengiriman</span>
-      <span class="yp-ticker__item">🌟 Jasa Joki Tugas — isi form, estimasi via WA</span>
+      <span class="yp-ticker__item">ðŸ–¨ï¸ Cetak dokumen, foto, banner, jilid &amp; buku custom</span>
+      <span class="yp-ticker__item">âš¡ Proses cepat â€” unggah file, konfirmasi via WhatsApp</span>
+      <span class="yp-ticker__item">ðŸ’Ž Market Digital: template, ebook, prompt AI, administrasi</span>
+      <span class="yp-ticker__item">ðŸ’Œ Undangan cetak &amp; digital</span>
+      <span class="yp-ticker__item">ðŸ“¦ ATK lengkap &amp; pengiriman</span>
+      <span class="yp-ticker__item">ðŸŒŸ Jasa Joki Tugas â€” isi form, estimasi via WA</span>
     </div>
   </div>
 </section>
 
-<!-- ============ HERO BANNER CAROUSEL ============ -->
-<section id="home" class="px-4 md:px-8 py-3 md:py-5 max-w-7xl mx-auto">
-  <div id="bannerCarousel" class="banner-carousel">
-    <!-- Skeleton loading -->
-    <div class="banner-skeleton"></div>
-  </div>
-</section>
-
-<!-- ============ LAYANAN PERCETAKAN ============ -->
-<section id="layanan" class="max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12">
-  <div class="max-w-2xl mb-6 md:mb-8">
-    <p class="eyebrow">Layanan Cetak &amp; Jasa</p>
-    <h1 class="section-title">Satu tempat untuk semua kebutuhan cetak &amp; Jasa.</h1>
-    <p class="text-slate-soft text-sm md:text-base mt-2">Cetak dokumen, foto, banner, jilid, buku custom, ATK, hingga jasa joki tugas — pilih layananmu, kami yang kerjakan.</p>
-  </div>
-
-    <div class="print-scroll lg:grid lg:grid-cols-4 lg:gap-4" id="printServices">
-    <!-- Skeleton loading -->
-    <div class="print-card animate-pulse" style="height: 260px; background: var(--skeleton-light);"></div>
-    <div class="print-card animate-pulse" style="height: 260px; background: var(--skeleton-light);"></div>
-    <div class="print-card animate-pulse" style="height: 260px; background: var(--skeleton-light);"></div>
-    <div class="print-card animate-pulse" style="height: 260px; background: var(--skeleton-light);"></div>
-  </div>
-</section>
-
-<!-- ============ MARKET DIGITAL — PRODUK DIGITAL (YOURPRINT) ============ -->
-<section id="digital" class="surface border-t border-line">
-  <div class="max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12">
-
-    <!-- Header section -->
-    <div class="max-w-3xl mb-7 md:mb-9">
-      <p class="eyebrow">Layanan Baru — Produk Digital</p>
-      <!-- <h2 class="section-title">Market Digital</h2> -->
-    </div>
-
-    <!-- Produk Digital Populer -->
-    <div class="flex flex-wrap items-end justify-between gap-3 mt-10 md:mt-14 mb-5">
-      <div class="max-w-2xl">
-        <h3 class="font-display font-bold text-xl md:text-2xl">Dapatkan Produk Digital Terbaikmu</h3>
+<!-- ============ HERO ============ -->
+<section id="home" class="px-4 md:px-8 pt-4 md:pt-6 max-w-7xl mx-auto">
+  <div class="hero-shell">
+    <div class="hero-copy">
+      <span class="hero-badge">
+        <span class="hero-badge__dot"></span>
+        Solusi Cetak &amp; Digital Terpercaya
+      </span>
+      <h1 class="hero-title">Solusi Cetak &amp; Digital <span class="hero-title__accent">Tanpa Ribet!</span></h1>
+      <p class="hero-subtitle">Semua kebutuhan percetakan, ATK, dan produk digital dalam satu tempat.</p>
+      <div class="hero-actions">
+        <a href="#layanan" class="cta-primary hero-cta">
+          Pesan Sekarang
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#quick-access" class="hero-link">
+          Lihat Layanan
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
       </div>
-      <a href="digital.html" class="cta-secondary text-sm" style="padding: .45rem 1.1rem;">
-        Lihat Semua Produk
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      <div class="hero-trust">
+        <span class="hero-trust__item"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6 9 17l-5-5"/></svg>Proses cepat</span>
+        <span class="hero-trust__item"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6 9 17l-5-5"/></svg>Konfirmasi WhatsApp</span>
+        <span class="hero-trust__item"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6 9 17l-5-5"/></svg>Lokal &amp; terpercaya</span>
+      </div>
+    </div>
+    <div class="hero-banner-wrap">
+      <div id="bannerCarousel" class="banner-carousel">
+        <!-- Skeleton loading -->
+        <div class="banner-skeleton"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUICK ACCESS CATEGORY ============ -->
+<section id="quick-access" class="max-w-7xl mx-auto px-4 md:px-8 py-6 md:py-8">
+  <div class="flex items-end justify-between gap-4 mb-4 md:mb-5">
+    <div>
+      <p class="eyebrow">Akses Cepat</p>
+      <h2 class="section-title !text-[1.35rem] md:!text-[1.75rem]">Mau urus apa hari ini?</h2>
+    </div>
+  </div>
+  <div class="quick-access-grid">
+    <a href="#layanan" class="qa-card">
+      <span class="qa-icon qa-icon--blue"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span>
+      <span class="qa-label">Cetak Dokumen</span>
+    </a>
+    <a href="#digital" class="qa-card">
+      <span class="qa-icon qa-icon--peach"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span>
+      <span class="qa-label">Produk Digital</span>
+    </a>
+    <a href="#unggulan" class="qa-card">
+      <span class="qa-icon qa-icon--mint"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/></svg></span>
+      <span class="qa-label">Buku Custom</span>
+    </a>
+    <a href="undangan.html" class="qa-card">
+      <span class="qa-icon qa-icon--lilac"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5a2 2 0 0 1 .86-1.64l7-4.9a2 2 0 0 1 2.28 0l7 4.9A2 2 0 0 1 22 9.5V17Z"/><path d="m22 9-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 9"/></svg></span>
+      <span class="qa-label">Undangan</span>
+    </a>
+    <a href="#produk" class="qa-card">
+      <span class="qa-icon qa-icon--sand"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m16 6-8.5 8.5a2.12 2.12 0 1 0 3 3L19 9a3.54 3.54 0 1 0-5-5L5.5 12.5a4.95 4.95 0 1 0 7 7L21 11"/></svg></span>
+      <span class="qa-label">Perlengkapan ATK</span>
+    </a>
+    <a href="digital.html" class="qa-card">
+      <span class="qa-icon qa-icon--sky"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+      <span class="qa-label">Template Siap Pakai</span>
+    </a>
+    <a href="#layanan" class="qa-card">
+      <span class="qa-icon qa-icon--rose"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+      <span class="qa-label">Asisten Tugas</span>
+    </a>
+    <a href="#kontak" class="qa-card">
+      <span class="qa-icon qa-icon--slate"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="1.5"/><circle cx="12" cy="6" r="1.5"/><circle cx="19" cy="6" r="1.5"/><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/><circle cx="5" cy="18" r="1.5"/><circle cx="12" cy="18" r="1.5"/><circle cx="19" cy="18" r="1.5"/></svg></span>
+      <span class="qa-label">Lainnya</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ LAYANAN / POPULAR FEATURES ============ -->
+<section id="layanan" class="section-soft">
+  <div class="max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12">
+    <div class="flex items-end justify-between gap-4 mb-6 md:mb-8">
+      <div class="max-w-2xl">
+        <p class="eyebrow">Popular Features</p>
+        <h2 class="section-title">Layanan favorit untuk kebutuhan cetak dan digital Anda.</h2>
+        <p class="text-slate-soft text-sm md:text-base mt-2">Pilih layanan, kirim detailnya, dan kami bantu proses dengan cepat.</p>
+      </div>
+      <a href="#kontak" class="section-seeall hidden sm:inline-flex">Butuh Bantuan
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
       </a>
     </div>
 
+    <div class="print-scroll lg:grid lg:grid-cols-4 lg:gap-4" id="printServices">
+      <!-- Skeleton loading -->
+      <div class="print-card animate-pulse" style="height: 260px; background: var(--skeleton-light);"></div>
+      <div class="print-card animate-pulse" style="height: 260px; background: var(--skeleton-light);"></div>
+      <div class="print-card animate-pulse" style="height: 260px; background: var(--skeleton-light);"></div>
+      <div class="print-card animate-pulse" style="height: 260px; background: var(--skeleton-light);"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARKET DIGITAL â€” PRODUK DIGITAL (YOURPRINT) ============ -->
+<section id="digital" class="surface border-t border-line">
+  <div class="max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12">
+
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-6 md:mb-8">
+      <div class="max-w-2xl">
+        <p class="eyebrow">Market Digital</p>
+        <h2 class="section-title">Produk digital praktis untuk belajar, bekerja, dan berkreasi.</h2>
+        <p class="text-slate-soft text-sm md:text-base mt-2">Template, ebook, administrasi, dan aset digital siap pakai untuk mendukung aktivitas Anda.</p>
+      </div>
+      <a href="digital.html" class="section-seeall">
+        Lihat Semua
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
     <div id="digitalProducts" class="digital-list lg:grid lg:grid-cols-4 lg:gap-4">
       <!-- Skeleton loading -->
       <div class="digital-row animate-pulse" style="height: 84px; background: var(--skeleton-light); border: none;"></div>
@@ -246,10 +326,10 @@
     <!-- Filter tabs kategori -->
     <div id="categoryTabs" class="flex items-center gap-1.5 md:gap-2 overflow-x-auto quicknav-scroll mb-4 md:mb-5">
       <button class="quicknav-pill is-active" data-category="Semua">Semua</button>
-      <button class="quicknav-pill" data-category="Kertas">📄 Kertas</button>
-      <button class="quicknav-pill" data-category="Alat Tulis">🖊️ Alat Tulis</button>
-      <button class="quicknav-pill" data-category="Aksesoris">📁 Aksesoris</button>
-      <button class="quicknav-pill" data-category="Perlengkapan">📎 Perlengkapan</button>
+      <button class="quicknav-pill" data-category="Kertas">ðŸ“„ Kertas</button>
+      <button class="quicknav-pill" data-category="Alat Tulis">ðŸ–Šï¸ Alat Tulis</button>
+      <button class="quicknav-pill" data-category="Aksesoris">ðŸ“ Aksesoris</button>
+      <button class="quicknav-pill" data-category="Perlengkapan">ðŸ“Ž Perlengkapan</button>
     </div>
 
     <div id="productGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 md:gap-3.5">
@@ -282,10 +362,10 @@
   <div class="max-w-7xl mx-auto px-4 md:px-8 relative">
     <div class="max-w-2xl mb-6 md:mb-8">
       <span class="inline-flex items-center gap-2 bg-highlight/15 text-highlight border border-highlight/40 text-xs font-mono font-medium px-3 py-1 rounded-full">
-        ⭐ LAYANAN UNGGULAN
+        â­ LAYANAN UNGGULAN
       </span>
       <h2 class="section-title text-white mt-4">Yang paling dipercaya pelanggan kami.</h2>
-      <p class="text-paper/70 mt-2 text-sm md:text-base">Bukan sekadar cetak biasa — ini yang sudah terbukti dipesan berulang.</p>
+      <p class="text-paper/70 mt-2 text-sm md:text-base">Bukan sekadar cetak biasa â€” ini yang sudah terbukti dipesan berulang.</p>
     </div>
 
     <div class="grid md:grid-cols-2 gap-4 md:gap-6">
@@ -301,7 +381,7 @@
         </div>
         <h3 class="font-display font-bold text-lg md:text-xl mt-3">Buku Custom &amp; TPQ</h3>
         <p class="text-paper/60 text-xs md:text-sm mt-1.5 leading-relaxed">
-          Buku tulis dan buku TPQ dengan desain cover, ukuran, dan isi sesuai kebutuhan Anda —
+          Buku tulis dan buku TPQ dengan desain cover, ukuran, dan isi sesuai kebutuhan Anda â€”
           cocok untuk sekolah, TPQ/madrasah, komunitas, atau brand pribadi.
         </p>
         <div class="featured-card__stats mt-3">
@@ -335,7 +415,7 @@
         <h3 class="font-display font-bold text-lg md:text-xl mt-3">Jasa Desain</h3>
         <p class="text-paper/60 text-xs md:text-sm mt-1.5 leading-relaxed">
           Butuh desain sebelum dicetak? Kami bantu buatkan desain cover buku, banner, undangan,
-          hingga materi promosi — hasil desain langsung lanjut dicetak di YourPrint.
+          hingga materi promosi â€” hasil desain langsung lanjut dicetak di YourPrint.
         </p>
         <div class="featured-card__stats mt-3">
           <span class="featured-card__stat-item">
@@ -408,7 +488,7 @@
         <span class="grid place-items-center w-8 h-8 rounded-md bg-paper text-ink font-display font-bold">Y</span>
         <span class="font-display font-bold text-lg text-white">Your<span class="text-stamp">Print</span></span>
       </a>
-      <p class="text-sm leading-relaxed max-w-xs">Creative • Printing • Digital Solution — cepat, rapi, dan bisa diandalkan sejak 2019.</p>
+      <p class="text-sm leading-relaxed max-w-xs">Creative â€¢ Printing â€¢ Digital Solution â€” cepat, rapi, dan bisa diandalkan sejak 2019.</p>
     </div>
 
     <!-- Menu Layanan -->
@@ -447,15 +527,15 @@
     <div>
       <h4 class="font-display font-semibold text-white mb-3 text-sm tracking-wide">JAM OPERASIONAL</h4>
       <ul class="text-sm space-y-1.5 font-mono">
-        <li class="flex justify-between gap-4"><span>Senin – Jumat</span><span>08.00–20.00</span></li>
-        <li class="flex justify-between gap-4"><span>Sabtu</span><span>08.00–17.00</span></li>
+        <li class="flex justify-between gap-4"><span>Senin â€“ Jumat</span><span>08.00â€“20.00</span></li>
+        <li class="flex justify-between gap-4"><span>Sabtu</span><span>08.00â€“17.00</span></li>
         <li class="flex justify-between gap-4"><span>Minggu</span><span>Tutup</span></li>
       </ul>
     </div>
 
   </div>
   <div class="border-t border-white/10 py-4 flex items-center justify-between text-xs text-paper/50 px-4 md:px-8 max-w-7xl mx-auto">
-    <span>© 2026 YourPrint. Seluruh hak cipta dilindungi.</span>
+    <span>Â© 2026 YourPrint. Seluruh hak cipta dilindungi.</span>
     <a href="admin.html" class="hover:text-white transition-colors">Admin Login</a>
   </div>
 </footer>
@@ -554,25 +634,21 @@
 
 <!-- ============ BOTTOM NAV (mobile) ============ -->
 <nav id="bottomNav" class="bottom-nav md:hidden">
-  <a href="#home" class="bottom-nav__item is-primary">
-    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
-    Home
+  <a href="#home" class="bottom-nav__item" data-nav="home">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+    <span>Home</span>
   </a>
-  <a href="#layanan" class="bottom-nav__item">
-    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-    Layanan
+  <a href="#produk" class="bottom-nav__item" data-nav="katalog">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    <span>Katalog</span>
   </a>
-  <a href="#produk" class="bottom-nav__item">
-    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
-    Produk
+  <a href="akun.html" class="bottom-nav__item" data-nav="pesanan">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2"/><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M16 11a4 4 0 0 1-8 0"/></svg>
+    <span>Pesanan</span>
   </a>
-  <a href="undangan.html" class="bottom-nav__item">
-    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-    Undangan
-  </a>
-  <a href="akun.html" class="bottom-nav__item">
-    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-    Akun
+  <a href="akun.html" class="bottom-nav__item" data-nav="akun">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="8" r="4"/></svg>
+    <span>Akun</span>
   </a>
 </nav>
 
